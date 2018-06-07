@@ -4,6 +4,7 @@ Work Outline
 
 ## Administratif ()
 ### Secretariat
+Francesco
 ### Delais
 ### Systèmes informatiques
 ### (Salles)
@@ -14,12 +15,15 @@ Work Outline
 #### Recettes DTP?
 ### Autre?
 ### Examens
+Tim
 #### Par Volee (avec parametres)
 #### Oraux (avec parametres)
 #### Assistants?
 
 ## Loisirs
-### Beeeeeers ()
+### Beeeeeers
+Francesco
 ### Activités Assos
 ### Menu
+Francesco
 ### Metro
