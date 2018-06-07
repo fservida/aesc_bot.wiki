@@ -9,6 +9,7 @@ Francesco
 ### Systèmes informatiques
 ### (Salles)
 ### # Telefone & Bureau
+### Conferences
 
 ## Aide aux cours
 ### Mini Aide Memoire
