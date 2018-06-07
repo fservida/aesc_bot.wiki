@@ -6,14 +6,16 @@ Work Outline
 ### Secretariat
 ### Delais
 ### Systèmes informatiques
-(### Salles)
+### (Salles)
+### # Telefone & Bureau
 
 ## Aide aux cours
-### Recettes DTP
+### Mini Aide Memoire
+#### Recettes DTP?
 ### Autre?
 ### Examens
-#### Par Volee
-#### Oraux (avec authentification)
+#### Par Volee (avec parametres)
+#### Oraux (avec parametres)
 #### Assistants?
 
 ## Loisirs
