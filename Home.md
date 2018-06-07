@@ -12,8 +12,8 @@ Francesco
 
 ## Aide aux cours
 ### Mini Aide Memoire
+Elenore
 #### Recettes DTP?
-### Autre?
 ### Examens
 Tim
 #### Par Volee (avec parametres)
